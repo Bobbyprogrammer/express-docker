@@ -5,7 +5,7 @@ dotenv.config();
 const app=express();
 
 app.get("/",(req,res)=>{
-     res.json({message:"Server is running small changes"})
+     res.json({message:"Server is running small changes added github actions"})
 })
 
 const PORT=process.env.PORT ?? 8000
