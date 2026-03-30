@@ -5,7 +5,7 @@ dotenv.config();
 const app=express();
 
 app.get("/",(req,res)=>{
-     res.json({message:"Server is running"})
+     res.json({message:"Server is running small changes"})
 })
 
 const PORT=process.env.PORT ?? 8000
